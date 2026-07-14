@@ -1,0 +1,55 @@
+{
+  "entityType" : "ASSET",
+  "entity" : {
+    "additionalInfo" : {
+      "description" : ""
+    },
+    "assetProfileId" : {
+      "entityType" : "ASSET_PROFILE",
+      "id" : "8b409310-7aaa-11f1-af6d-599523018792"
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "externalId" : null,
+    "id" : {
+      "entityType" : "ASSET",
+      "id" : "2dcef140-7b90-11f1-b007-61b92d88ca0c"
+    },
+    "label" : null,
+    "name" : "bldg_a",
+    "type" : "default"
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "2dcef140-7b90-11f1-b007-61b92d88ca0c"
+    },
+    "to" : {
+      "entityType" : "ASSET",
+      "id" : "325ba550-7b90-11f1-b007-61b92d88ca0c"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 47
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "2dcef140-7b90-11f1-b007-61b92d88ca0c"
+    },
+    "to" : {
+      "entityType" : "ASSET",
+      "id" : "3a796f60-7b90-11f1-b007-61b92d88ca0c"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 46
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

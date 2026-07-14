@@ -1,0 +1,116 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "gateway" : false,
+      "overwriteActivityTime" : false,
+      "description" : ""
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "139fcc30-7b91-11f1-b007-61b92d88ca0c"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "2f788600-7af5-11f1-b007-61b92d88ca0c"
+    },
+    "label" : "test-sensor",
+    "name" : "test-sensor",
+    "softwareId" : null,
+    "type" : "pump"
+  },
+  "credentials" : {
+    "credentialsId" : "mv4nndizad9wg9rjkhi4",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "325ba550-7b90-11f1-b007-61b92d88ca0c"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "2f788600-7af5-11f1-b007-61b92d88ca0c"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 48
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : true,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1784007903969,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1784007903969,
+      "longValue" : 0,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityTimeout",
+      "lastUpdateTs" : 1783868059419,
+      "longValue" : 18000,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastActivityTime",
+      "lastUpdateTs" : 1784029896797,
+      "longValue" : 1784029896693,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "location",
+      "lastUpdateTs" : 1783596926410,
+      "longValue" : null,
+      "strValue" : "bldg_a/f0"
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : 31590.0,
+      "jsonValue" : null,
+      "key" : "runtimeSeconds",
+      "lastUpdateTs" : 1784029901729,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "temperature_high_limit",
+      "lastUpdateTs" : 1783596879620,
+      "longValue" : 24,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}
